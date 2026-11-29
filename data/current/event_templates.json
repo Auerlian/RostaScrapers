@@ -31,7 +31,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.442392+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "2ae8b551516d",
     "record_hash": "94da261ec2e6"
@@ -68,7 +68,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.442882+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "aef2060ce952",
     "record_hash": "3a57ae57e816"
@@ -105,7 +105,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.443033+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a57f02dd9252",
     "record_hash": "aebcfadd0532"
@@ -142,7 +142,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.443142+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "ff46844e15ef",
     "record_hash": "3f9a833b4fa7"
@@ -179,7 +179,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.200878+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a159023d1902",
     "record_hash": "0611407b79d8"
@@ -216,7 +216,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.364569+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "7a4bc7f4b52d",
     "record_hash": "1f7cd61dd725"
@@ -253,7 +253,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.364854+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "eb6bf64d6aaf",
     "record_hash": "8efbe1c1a351"
@@ -290,7 +290,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365074+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "8f424cd98cec",
     "record_hash": "ef5f4ba14616"
@@ -327,7 +327,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.201310+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "13ce5a0ca753",
     "record_hash": "8212c5898a55"
@@ -364,7 +364,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365242+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "0e9763f6ec78",
     "record_hash": "e6c9fa0e6c76"
@@ -401,7 +401,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365407+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "24ee8f517d7a",
     "record_hash": "3d23fae43f8d"
@@ -438,7 +438,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365563+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "1fd5542fd519",
     "record_hash": "556945acd06c"
@@ -474,8 +474,8 @@
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-11-28T14:54:00.927190+00:00",
-    "last_seen_at": "2026-11-28T14:54:00.927190+00:00",
+    "first_seen_at": "2026-11-29T14:52:58.462553+00:00",
+    "last_seen_at": "2026-11-29T14:52:58.462553+00:00",
     "deleted_at": null,
     "source_hash": "e7d221d027d0",
     "record_hash": "e9924c3fea67"
@@ -511,8 +511,8 @@
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-11-28T14:54:00.927980+00:00",
-    "last_seen_at": "2026-11-28T14:54:00.927980+00:00",
+    "first_seen_at": "2026-11-29T14:52:58.463203+00:00",
+    "last_seen_at": "2026-11-29T14:52:58.463203+00:00",
     "deleted_at": null,
     "source_hash": "4cc94b22a47f",
     "record_hash": "4e877a340b4d"
@@ -542,17 +542,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snwre-20261128143000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-sacde-20261129143000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-28T14:54:00.928149+00:00",
-    "last_seen_at": "2026-11-28T14:54:00.928149+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
-    "source_hash": "61f920121c2e",
-    "record_hash": "5272fbb393c6"
+    "source_hash": "bddc65eb9cda",
+    "record_hash": "c7702ff081db"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-individual-ticket",
@@ -562,8 +562,8 @@
     "slug": "chocolate-celebration-cake-individual-ticket",
     "category": null,
     "sub_category": null,
-    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | One ticket for one person for the Christmas Yule Log Workshop.",
-    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | One ticket for one person for the Christmas Yule Log Workshop.",
+    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | One ticket for one person for the Croissant, Pain au Chocolat & Pain aux Raisins Workshop.",
+    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | One ticket for one person for the Croissant, Pain au Chocolat & Pain aux Raisins Workshop.",
     "description_ai": null,
     "summary_short": null,
     "summary_medium": null,
@@ -579,17 +579,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snwre-20261128143000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-sacde-20261129143000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-06-23T09:27:56.885567+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
-    "source_hash": "0d9b5d4de6fe",
-    "record_hash": "f5c63e241408"
+    "source_hash": "2e5eb8ef4782",
+    "record_hash": "cc9c053a45d8"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-with-two-gla": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-with-two-gla",
@@ -599,8 +599,8 @@
     "slug": "chocolate-celebration-cake-ticket-duo-with-two-gla",
     "category": null,
     "sub_category": null,
-    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one glasses of wine per person for the Christmas Yule Log Workshop. The wine list is available on demand.",
-    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one glasses of wine per person for the Christmas Yule Log Workshop. The wine list is available on demand.",
+    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with two glasses of wine for the Croissant, Pain au Chocolat & Pain aux Raisins Workshop. The wine list is available on demand.",
+    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with two glasses of wine for the Croissant, Pain au Chocolat & Pain aux Raisins Workshop. The wine list is available on demand.",
     "description_ai": null,
     "summary_short": null,
     "summary_medium": null,
@@ -616,24 +616,24 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snwre-20261128143000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-sacde-20261129143000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-06-23T09:27:56.885752+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
-    "source_hash": "2d777cb5ac6a",
-    "record_hash": "9187c7a87ea0"
+    "source_hash": "6a8de2fe4d66",
+    "record_hash": "0ca5f1dae564"
   },
-  "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket-for-celebrat": {
-    "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket-for-celebrat",
+  "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat": {
+    "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat",
     "provider_id": "provider-comptoir-bakery",
     "source_template_id": null,
-    "title": "Chocolate celebration cake — Duo ticket for celebration",
-    "slug": "chocolate-celebration-cake-duo-ticket-for-celebrat",
+    "title": "Chocolate celebration cake — Ticket Duo for celebration",
+    "slug": "chocolate-celebration-cake-ticket-duo-for-celebrat",
     "category": null,
     "sub_category": null,
     "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one of our cake with candles for celebrations. The list of our cakes is available on demand.",
@@ -653,17 +653,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snwre-20261128143000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-sacde-20261129143000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-11-28T14:54:00.928661+00:00",
-    "last_seen_at": "2026-11-28T14:54:00.928661+00:00",
+    "first_seen_at": "2026-06-23T09:27:56.885927+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
-    "source_hash": "30f4fa694c29",
-    "record_hash": "96d0af61f3ed"
+    "source_hash": "c38215043591",
+    "record_hash": "594e7693cfd6"
   },
   "event-template-comptoir-bakery-hand-holding-butter-croissant-black-friday-two-for": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-butter-croissant-black-friday-two-for",
@@ -697,7 +697,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.202492+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "7a83e4bbffd3",
     "record_hash": "74c9436fa483"
@@ -734,7 +734,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112532+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "f488cdb4731a",
     "record_hash": "f363e0e5c986"
@@ -771,7 +771,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112683+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "1244447cdd3c",
     "record_hash": "a6b426b66d42"
@@ -808,7 +808,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112830+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "973574e3fe97",
     "record_hash": "13b5fda0f6e6"
@@ -845,7 +845,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.202803+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "61275f129990",
     "record_hash": "3b9573884bdd"
@@ -882,7 +882,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112989+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "7030ec9259cd",
     "record_hash": "67276eaa0736"
@@ -919,7 +919,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113142+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "76e029d0abd8",
     "record_hash": "b3bb0549d49d"
@@ -956,7 +956,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113278+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a49db4611be8",
     "record_hash": "d1ff23229a72"
@@ -993,7 +993,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203133+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "93e27f387efb",
     "record_hash": "539cc1989a54"
@@ -1030,7 +1030,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113418+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a08ad796837c",
     "record_hash": "77aa4e645a1f"
@@ -1067,7 +1067,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113561+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "06c84c9f98cc",
     "record_hash": "bd1990d4dd8c"
@@ -1104,7 +1104,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113694+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "bedbaa99222f",
     "record_hash": "56d274fc8d82"
@@ -1141,7 +1141,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203432+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a89bcd8e44ce",
     "record_hash": "6adf56d8559f"
@@ -1178,7 +1178,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113829+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "44a31a91be74",
     "record_hash": "000dc6931d47"
@@ -1215,7 +1215,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113965+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a4301432a9ca",
     "record_hash": "7033ff3e1870"
@@ -1252,7 +1252,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.114120+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "547b3265e9dd",
     "record_hash": "cfc7ff0c433c"
@@ -1289,7 +1289,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203739+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "cc06b6580d96",
     "record_hash": "7e9ed70dc292"
@@ -1326,7 +1326,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.115969+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a519e5ddd3c5",
     "record_hash": "bdb1d1bf3010"
@@ -1363,7 +1363,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116183+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a8e1754b8cb9",
     "record_hash": "cf03c217086b"
@@ -1400,7 +1400,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116341+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a99e70c70045",
     "record_hash": "1af07dd1a6fd"
@@ -1437,7 +1437,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.204106+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "3ff3b1284787",
     "record_hash": "335289e5a218"
@@ -1474,7 +1474,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116491+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "1037ab86b853",
     "record_hash": "5f4297395a72"
@@ -1511,7 +1511,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116637+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "aebbce35454b",
     "record_hash": "02cc4d2712ba"
@@ -1548,7 +1548,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116780+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "9e7df2ce39b6",
     "record_hash": "bfdd1c8b7324"
@@ -1584,8 +1584,8 @@
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-11-28T14:54:00.933789+00:00",
-    "last_seen_at": "2026-11-28T14:54:00.933789+00:00",
+    "first_seen_at": "2026-11-29T14:52:58.467920+00:00",
+    "last_seen_at": "2026-11-29T14:52:58.467920+00:00",
     "deleted_at": null,
     "source_hash": "a9e4408dbb54",
     "record_hash": "9d2ea6e49900"
@@ -1622,7 +1622,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.204728+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "3849459aedba",
     "record_hash": "f0509d6d4ad4"
@@ -1659,7 +1659,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.188703+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "fdbcb2a3b104",
     "record_hash": "17e01c43428c"
@@ -1696,7 +1696,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.188857+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "a53b3855b148",
     "record_hash": "6a16c384ca62"
@@ -1733,10 +1733,47 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.189002+00:00",
-    "last_seen_at": "2026-11-28T14:54:02.372802+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.207783+00:00",
     "deleted_at": null,
     "source_hash": "2feb0e99d080",
     "record_hash": "b402d35e777a"
+  },
+  "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket-for-celebrat": {
+    "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket-for-celebrat",
+    "provider_id": "provider-comptoir-bakery",
+    "source_template_id": null,
+    "title": "Chocolate celebration cake — Duo ticket for celebration",
+    "slug": "chocolate-celebration-cake-duo-ticket-for-celebrat",
+    "category": null,
+    "sub_category": null,
+    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one of our cake with candles for celebrations. The list of our cakes is available on demand.",
+    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one of our cake with candles for celebrations. The list of our cakes is available on demand.",
+    "description_ai": null,
+    "summary_short": null,
+    "summary_medium": null,
+    "tags": [],
+    "occasion_tags": [],
+    "skills_required": [],
+    "skills_created": [],
+    "age_min": null,
+    "age_max": null,
+    "audience": null,
+    "family_friendly": false,
+    "beginner_friendly": false,
+    "duration_minutes": null,
+    "price_from": 240.0,
+    "currency": "GBP",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snwre-20261128143000",
+    "image_urls": [
+      "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
+    ],
+    "location_scope": null,
+    "status": "removed",
+    "first_seen_at": "2026-11-28T14:54:00.928661+00:00",
+    "last_seen_at": "2026-11-29T14:53:00.208061+00:00",
+    "deleted_at": "2026-11-29T14:53:00.208061+00:00",
+    "source_hash": "30f4fa694c29",
+    "record_hash": "96d0af61f3ed"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-duo-ticket",
@@ -1885,43 +1922,6 @@
     "deleted_at": "2026-11-23T17:03:47.541848+00:00",
     "source_hash": "36ab3c57657c",
     "record_hash": "1a27663711de"
-  },
-  "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat": {
-    "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat",
-    "provider_id": "provider-comptoir-bakery",
-    "source_template_id": null,
-    "title": "Chocolate celebration cake — Ticket Duo for celebration",
-    "slug": "chocolate-celebration-cake-ticket-duo-for-celebrat",
-    "category": null,
-    "sub_category": null,
-    "description_raw": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one of our cake with candles for celebrations. The list of our cakes is available on demand.",
-    "description_clean": "Learn to transform a simple cake into a stunning masterpiece in our hands- on workshop led by our chef. | Two tickets for two persons, with one of our cake with candles for celebrations. The list of our cakes is available on demand.",
-    "description_ai": null,
-    "summary_short": null,
-    "summary_medium": null,
-    "tags": [],
-    "occasion_tags": [],
-    "skills_required": [],
-    "skills_created": [],
-    "age_min": null,
-    "age_max": null,
-    "audience": null,
-    "family_friendly": false,
-    "beginner_friendly": false,
-    "duration_minutes": null,
-    "price_from": 240.0,
-    "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-sv5f5-20261121143000",
-    "image_urls": [
-      "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
-    ],
-    "location_scope": null,
-    "status": "removed",
-    "first_seen_at": "2026-06-23T09:27:56.885927+00:00",
-    "last_seen_at": "2026-11-22T13:53:55.088693+00:00",
-    "deleted_at": "2026-11-22T13:53:55.088693+00:00",
-    "source_hash": "8e00142f1754",
-    "record_hash": "14bfe38c1758"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-after-work-bun-class": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-after-work-bun-class",
