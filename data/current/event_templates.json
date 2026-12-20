@@ -31,7 +31,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.442392+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
     "source_hash": "2ae8b551516d",
     "record_hash": "94da261ec2e6"
@@ -68,7 +68,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.442882+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
     "source_hash": "aef2060ce952",
     "record_hash": "3a57ae57e816"
@@ -105,7 +105,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.443033+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
     "source_hash": "a57f02dd9252",
     "record_hash": "aebcfadd0532"
@@ -142,7 +142,7 @@
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-03-15T08:34:56.443142+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
     "source_hash": "ff46844e15ef",
     "record_hash": "3f9a833b4fa7"
@@ -172,17 +172,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Christmas_Workshop5.jpg?crop=center&height=1000&v=1788949600&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.200878+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "cfb177431f3a",
-    "record_hash": "36ef2c962abf"
+    "source_hash": "e76f67b694e9",
+    "record_hash": "be43609dc95d"
   },
   "event-template-comptoir-bakery-christmas-biscuits-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-christmas-biscuits-individual-ticket",
@@ -209,17 +209,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Christmas_Workshop5.jpg?crop=center&height=1000&v=1788949600&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.364569+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "3458560a26c5",
-    "record_hash": "01e15bca4462"
+    "source_hash": "277ccdca7835",
+    "record_hash": "1b285d572a72"
   },
   "event-template-comptoir-bakery-christmas-biscuits-ticket-duo-with-two-glasses-of-": {
     "event_template_id": "event-template-comptoir-bakery-christmas-biscuits-ticket-duo-with-two-glasses-of-",
@@ -246,17 +246,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Christmas_Workshop5.jpg?crop=center&height=1000&v=1788949600&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.364854+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "e58e26987046",
-    "record_hash": "7a462969a0b0"
+    "source_hash": "445058038db3",
+    "record_hash": "07ef20ea0722"
   },
   "event-template-comptoir-bakery-christmas-biscuits-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-christmas-biscuits-ticket-duo-for-celebration",
@@ -283,17 +283,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Christmas_Workshop5.jpg?crop=center&height=1000&v=1788949600&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365074+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "e264e4f26be4",
-    "record_hash": "38e5ea44343b"
+    "source_hash": "3f89a531885f",
+    "record_hash": "cbfb58da722a"
   },
   "event-template-comptoir-bakery-christmas-buns-black-friday-two-for-one-ticket": {
     "event_template_id": "event-template-comptoir-bakery-christmas-buns-black-friday-two-for-one-ticket",
@@ -320,17 +320,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Branded_Content9.jpg?crop=center&height=1000&v=1788949638&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.201310+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "3b2df0776832",
-    "record_hash": "d5e259a32535"
+    "source_hash": "c68442e81a37",
+    "record_hash": "206e167a0f8b"
   },
   "event-template-comptoir-bakery-christmas-buns-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-christmas-buns-individual-ticket",
@@ -357,17 +357,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Branded_Content9.jpg?crop=center&height=1000&v=1788949638&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365242+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "efe98fee63b7",
-    "record_hash": "3a08d3d3f78f"
+    "source_hash": "3a2605e7e723",
+    "record_hash": "a9f90606c0d8"
   },
   "event-template-comptoir-bakery-christmas-buns-ticket-duo-with-two-glasses-of-wine": {
     "event_template_id": "event-template-comptoir-bakery-christmas-buns-ticket-duo-with-two-glasses-of-wine",
@@ -394,17 +394,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Branded_Content9.jpg?crop=center&height=1000&v=1788949638&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365407+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "dae3fe3368ad",
-    "record_hash": "b0688235fcd5"
+    "source_hash": "8e1b7498a804",
+    "record_hash": "5968e718c2d0"
   },
   "event-template-comptoir-bakery-christmas-buns-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-christmas-buns-ticket-duo-for-celebration",
@@ -431,17 +431,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Branded_Content9.jpg?crop=center&height=1000&v=1788949638&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-09-09T10:34:51.365563+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "787a15dcd3d8",
-    "record_hash": "a2d5d784ffa0"
+    "source_hash": "d863d0315820",
+    "record_hash": "97553d9f8418"
   },
   "event-template-comptoir-bakery-chocolate-yule-log-with-a-white-cream-filling-on-a": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-yule-log-with-a-white-cream-filling-on-a",
@@ -468,17 +468,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/yulelogworkshop1.jpg?crop=center&height=1000&v=1757321901&width=1000"
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-12-19T11:21:09.395662+00:00",
-    "last_seen_at": "2026-12-19T11:21:09.395662+00:00",
+    "first_seen_at": "2026-12-20T11:29:43.955802+00:00",
+    "last_seen_at": "2026-12-20T11:29:43.955802+00:00",
     "deleted_at": null,
-    "source_hash": "707d38faed97",
-    "record_hash": "7d89a6430414"
+    "source_hash": "84df83d4bc3f",
+    "record_hash": "135ca423a9fc"
   },
   "event-template-comptoir-bakery-three-round-baked-pastries-with-decorative-crust-o": {
     "event_template_id": "event-template-comptoir-bakery-three-round-baked-pastries-with-decorative-crust-o",
@@ -505,17 +505,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/galettedesroisworkshop1.jpg?crop=center&height=1000&v=1757342586&width=1000"
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-12-19T11:21:09.396436+00:00",
-    "last_seen_at": "2026-12-19T11:21:09.396436+00:00",
+    "first_seen_at": "2026-12-20T11:29:43.956256+00:00",
+    "last_seen_at": "2026-12-20T11:29:43.956256+00:00",
     "deleted_at": null,
-    "source_hash": "2b6a9ebe5709",
-    "record_hash": "85bd40bd7a51"
+    "source_hash": "289479fa6e16",
+    "record_hash": "5f30778b8fff"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-black-friday-two-for-on": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-black-friday-two-for-on",
@@ -542,17 +542,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-28T14:54:00.928149+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "bd2bf83e6d4c",
-    "record_hash": "293778a6f5c2"
+    "source_hash": "5ce0b50ef66d",
+    "record_hash": "b0e91c20d127"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-individual-ticket",
@@ -579,17 +579,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-06-23T09:27:56.885567+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "b4577905825b",
-    "record_hash": "d7552e0aa84f"
+    "source_hash": "bf7dd88eb3c5",
+    "record_hash": "b2da7ec43f53"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-with-two-gla": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-with-two-gla",
@@ -616,17 +616,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-06-23T09:27:56.885752+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "1d1a388e9301",
-    "record_hash": "520d3a43c1f8"
+    "source_hash": "46cdb994795d",
+    "record_hash": "4331575a2fe4"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-ticket-duo-for-celebrat",
@@ -653,17 +653,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/f892877a-b127-48f4-945f-82ee25711bec.jpg?crop=center&height=1000&v=1773323604&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-06-23T09:27:56.885927+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "dda429ccb7b3",
-    "record_hash": "fd995bbb8b2c"
+    "source_hash": "e4ff7155812d",
+    "record_hash": "2d8981991497"
   },
   "event-template-comptoir-bakery-hand-holding-butter-croissant-black-friday-two-for": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-butter-croissant-black-friday-two-for",
@@ -690,17 +690,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-125.jpg?crop=center&height=1000&v=1743080149&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.202492+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "20933d09f24c",
-    "record_hash": "95456f7cab69"
+    "source_hash": "c3bdd3d538a0",
+    "record_hash": "13ae43d68a01"
   },
   "event-template-comptoir-bakery-hand-holding-butter-croissant-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-butter-croissant-individual-ticket",
@@ -727,17 +727,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-125.jpg?crop=center&height=1000&v=1743080149&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112532+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "0efe3223a8ca",
-    "record_hash": "eac93fab4199"
+    "source_hash": "3ccdf1076540",
+    "record_hash": "75155929c796"
   },
   "event-template-comptoir-bakery-hand-holding-butter-croissant-ticket-duo-with-two-": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-butter-croissant-ticket-duo-with-two-",
@@ -764,17 +764,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-125.jpg?crop=center&height=1000&v=1743080149&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112683+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "a32bcf2f03df",
-    "record_hash": "21300a2cbb32"
+    "source_hash": "a0311ed01cbe",
+    "record_hash": "11b18df334b0"
   },
   "event-template-comptoir-bakery-hand-holding-butter-croissant-ticket-duo-for-celeb": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-butter-croissant-ticket-duo-for-celeb",
@@ -801,17 +801,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-125.jpg?crop=center&height=1000&v=1743080149&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112830+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "f72fbfd49b01",
-    "record_hash": "7dd606023803"
+    "source_hash": "9fd56ebd2ab2",
+    "record_hash": "9a7c97811e61"
   },
   "event-template-comptoir-bakery-sliced-pistachio-brionut-black-friday-two-for-one-": {
     "event_template_id": "event-template-comptoir-bakery-sliced-pistachio-brionut-black-friday-two-for-one-",
@@ -838,17 +838,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-121.jpg?crop=center&height=1000&v=1743090177&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.202803+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "6c54fb239783",
-    "record_hash": "a1b13d74dd9d"
+    "source_hash": "f12f2591a367",
+    "record_hash": "1e3646cd1223"
   },
   "event-template-comptoir-bakery-sliced-pistachio-brionut-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-sliced-pistachio-brionut-individual-ticket",
@@ -875,17 +875,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-121.jpg?crop=center&height=1000&v=1743090177&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.112989+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "fbd590a858b0",
-    "record_hash": "902561e0be21"
+    "source_hash": "f7012195e3c2",
+    "record_hash": "d5b7c70efe7b"
   },
   "event-template-comptoir-bakery-sliced-pistachio-brionut-ticket-duo-with-two-glass": {
     "event_template_id": "event-template-comptoir-bakery-sliced-pistachio-brionut-ticket-duo-with-two-glass",
@@ -912,17 +912,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-121.jpg?crop=center&height=1000&v=1743090177&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113142+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "a2a39c1cd32c",
-    "record_hash": "5714e9a6ba6e"
+    "source_hash": "390bdeada6c3",
+    "record_hash": "7863f1170c54"
   },
   "event-template-comptoir-bakery-sliced-pistachio-brionut-ticket-duo-for-celebratio": {
     "event_template_id": "event-template-comptoir-bakery-sliced-pistachio-brionut-ticket-duo-for-celebratio",
@@ -949,17 +949,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Comptoit_Bakery-121.jpg?crop=center&height=1000&v=1743090177&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113278+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "edaddc3ef200",
-    "record_hash": "81e6fd724fdd"
+    "source_hash": "e58d6c935ca2",
+    "record_hash": "f17d8557b9d2"
   },
   "event-template-comptoir-bakery-piping-filling-into-tartlettes-black-friday-two-fo": {
     "event_template_id": "event-template-comptoir-bakery-piping-filling-into-tartlettes-black-friday-two-fo",
@@ -986,17 +986,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/tarteletteworkshop3_Medium_50c53caf-76a4-419c-b329-74cc24d1ca2d.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203133+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "9c7331143159",
-    "record_hash": "54b5a070b4a0"
+    "source_hash": "911715f6394d",
+    "record_hash": "5d952133bb0a"
   },
   "event-template-comptoir-bakery-piping-filling-into-tartlettes-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-piping-filling-into-tartlettes-individual-ticket",
@@ -1023,17 +1023,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/tarteletteworkshop3_Medium_50c53caf-76a4-419c-b329-74cc24d1ca2d.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113418+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "9ee27a2e7f03",
-    "record_hash": "ddf40be512eb"
+    "source_hash": "49336f9808e3",
+    "record_hash": "79acac1eaed6"
   },
   "event-template-comptoir-bakery-piping-filling-into-tartlettes-ticket-duo-with-two": {
     "event_template_id": "event-template-comptoir-bakery-piping-filling-into-tartlettes-ticket-duo-with-two",
@@ -1060,17 +1060,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/tarteletteworkshop3_Medium_50c53caf-76a4-419c-b329-74cc24d1ca2d.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113561+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "74311c0a4e2f",
-    "record_hash": "6f9041fd397e"
+    "source_hash": "7655b11c1695",
+    "record_hash": "45bef29b4aef"
   },
   "event-template-comptoir-bakery-piping-filling-into-tartlettes-ticket-duo-for-cele": {
     "event_template_id": "event-template-comptoir-bakery-piping-filling-into-tartlettes-ticket-duo-for-cele",
@@ -1097,17 +1097,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/tarteletteworkshop3_Medium_50c53caf-76a4-419c-b329-74cc24d1ca2d.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113694+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "b794f64ad8fb",
-    "record_hash": "632b06fd4506"
+    "source_hash": "2a08356d2216",
+    "record_hash": "506bdb02f28e"
   },
   "event-template-comptoir-bakery-hand-holding-3-macarons-black-friday-two-for-one-t": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-3-macarons-black-friday-two-for-one-t",
@@ -1134,17 +1134,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaroon_8de1d570-24a0-4ccf-926e-68375860b374.png?crop=center&height=1000&v=1756981405&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203432+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "6dcd2bc8a149",
-    "record_hash": "e583c0a63d9e"
+    "source_hash": "160f86a6902f",
+    "record_hash": "e11c5f3e0d4f"
   },
   "event-template-comptoir-bakery-hand-holding-3-macarons-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-3-macarons-individual-ticket",
@@ -1171,17 +1171,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaroon_8de1d570-24a0-4ccf-926e-68375860b374.png?crop=center&height=1000&v=1756981405&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113829+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "4a1d2e61a621",
-    "record_hash": "7310bf82772b"
+    "source_hash": "757e13767092",
+    "record_hash": "9af28b7ffd5f"
   },
   "event-template-comptoir-bakery-hand-holding-3-macarons-ticket-duo-with-two-glasse": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-3-macarons-ticket-duo-with-two-glasse",
@@ -1208,17 +1208,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaroon_8de1d570-24a0-4ccf-926e-68375860b374.png?crop=center&height=1000&v=1756981405&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.113965+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "978ecdd26874",
-    "record_hash": "8f1d40527650"
+    "source_hash": "1ced3d7d26ea",
+    "record_hash": "511667c710ed"
   },
   "event-template-comptoir-bakery-hand-holding-3-macarons-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-hand-holding-3-macarons-ticket-duo-for-celebration",
@@ -1245,17 +1245,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaroon_8de1d570-24a0-4ccf-926e-68375860b374.png?crop=center&height=1000&v=1756981405&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.114120+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "760110096d9b",
-    "record_hash": "38b5597db5c7"
+    "source_hash": "d0c3d2b12cfb",
+    "record_hash": "8beb9725f6fa"
   },
   "event-template-comptoir-bakery-eclair-pastries-black-friday-two-for-one-ticket": {
     "event_template_id": "event-template-comptoir-bakery-eclair-pastries-black-friday-two-for-one-ticket",
@@ -1282,17 +1282,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Eclaire.jpg?crop=center&height=1000&v=1743092024&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.203739+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "b7c481d689bc",
-    "record_hash": "8acae89d8b91"
+    "source_hash": "b1e2d37eeb1c",
+    "record_hash": "e3382d28ebc8"
   },
   "event-template-comptoir-bakery-eclair-pastries-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-eclair-pastries-individual-ticket",
@@ -1319,17 +1319,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Eclaire.jpg?crop=center&height=1000&v=1743092024&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.115969+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "c2aa84679051",
-    "record_hash": "03c269dfff70"
+    "source_hash": "88ff15f27adc",
+    "record_hash": "4d556759c3ed"
   },
   "event-template-comptoir-bakery-eclair-pastries-ticket-duo-with-two-glasses-of-win": {
     "event_template_id": "event-template-comptoir-bakery-eclair-pastries-ticket-duo-with-two-glasses-of-win",
@@ -1356,17 +1356,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Eclaire.jpg?crop=center&height=1000&v=1743092024&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116183+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "2263e534d114",
-    "record_hash": "2f2ae4ef29fb"
+    "source_hash": "955b52d0bf8e",
+    "record_hash": "d9fa19337a44"
   },
   "event-template-comptoir-bakery-eclair-pastries-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-eclair-pastries-ticket-duo-for-celebration",
@@ -1393,17 +1393,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/Eclaire.jpg?crop=center&height=1000&v=1743092024&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-07-15T07:57:58.116341+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "99527b6665e1",
-    "record_hash": "3051f081326c"
+    "source_hash": "2618b2848858",
+    "record_hash": "9a226c562109"
   },
   "event-template-comptoir-bakery-mille-feuille-sliced-black-friday-two-for-one-tick": {
     "event_template_id": "event-template-comptoir-bakery-mille-feuille-sliced-black-friday-two-for-one-tick",
@@ -1430,17 +1430,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/workshopmillefeuille3_c3859b81-7552-43f8-aabe-0bf109e8452f.png?crop=center&height=1000&v=1797437360&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-12-17T12:13:08.156767+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "98c3c5b7d42b",
-    "record_hash": "7993709755f0"
+    "source_hash": "0209cf0e9f1f",
+    "record_hash": "133681e6933d"
   },
   "event-template-comptoir-bakery-mille-feuille-sliced-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-mille-feuille-sliced-individual-ticket",
@@ -1467,17 +1467,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/workshopmillefeuille3_c3859b81-7552-43f8-aabe-0bf109e8452f.png?crop=center&height=1000&v=1797437360&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-12-17T12:13:08.156950+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "afeaf8f091c4",
-    "record_hash": "3548ba2520ae"
+    "source_hash": "74f00090625e",
+    "record_hash": "61158f71dd75"
   },
   "event-template-comptoir-bakery-mille-feuille-sliced-ticket-duo-with-two-glasses-o": {
     "event_template_id": "event-template-comptoir-bakery-mille-feuille-sliced-ticket-duo-with-two-glasses-o",
@@ -1504,17 +1504,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/workshopmillefeuille3_c3859b81-7552-43f8-aabe-0bf109e8452f.png?crop=center&height=1000&v=1797437360&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-12-17T12:13:08.157115+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "66851cd0a5b0",
-    "record_hash": "84a8fefa86bf"
+    "source_hash": "687f97e8f066",
+    "record_hash": "7e624c3bc155"
   },
   "event-template-comptoir-bakery-mille-feuille-sliced-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-mille-feuille-sliced-ticket-duo-for-celebration",
@@ -1541,17 +1541,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/workshopmillefeuille3_c3859b81-7552-43f8-aabe-0bf109e8452f.png?crop=center&height=1000&v=1797437360&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-12-17T12:13:08.157293+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "6b4be98e3326",
-    "record_hash": "5a4cf32f669a"
+    "source_hash": "31212f90759d",
+    "record_hash": "49be2f16888c"
   },
   "event-template-comptoir-bakery-person-holding-bread-made-in-sourdough-and-baguett": {
     "event_template_id": "event-template-comptoir-bakery-person-holding-bread-made-in-sourdough-and-baguett",
@@ -1578,17 +1578,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/IMG_2980.heic?crop=center&height=1000&v=1771604626&width=1000"
     ],
     "location_scope": null,
     "status": "active",
-    "first_seen_at": "2026-12-19T11:21:09.401938+00:00",
-    "last_seen_at": "2026-12-19T11:21:09.401938+00:00",
+    "first_seen_at": "2026-12-20T11:29:43.959549+00:00",
+    "last_seen_at": "2026-12-20T11:29:43.959549+00:00",
     "deleted_at": null,
-    "source_hash": "f34398caee63",
-    "record_hash": "ae7db19d8ae3"
+    "source_hash": "14f1241689da",
+    "record_hash": "d60e9c84becd"
   },
   "event-template-comptoir-bakery-macaron-workshop-black-friday-two-for-one-ticket": {
     "event_template_id": "event-template-comptoir-bakery-macaron-workshop-black-friday-two-for-one-ticket",
@@ -1615,17 +1615,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaronworkshop1_Medium_f57aa6fa-7aee-467d-b99d-deed4e3348bc.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-11-23T17:03:46.204728+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "79732244e498",
-    "record_hash": "abfb880f6f49"
+    "source_hash": "086692de8dab",
+    "record_hash": "6101935b347f"
   },
   "event-template-comptoir-bakery-macaron-workshop-individual-ticket": {
     "event_template_id": "event-template-comptoir-bakery-macaron-workshop-individual-ticket",
@@ -1652,17 +1652,17 @@
     "duration_minutes": null,
     "price_from": 105.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaronworkshop1_Medium_f57aa6fa-7aee-467d-b99d-deed4e3348bc.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.188703+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "652ab4032581",
-    "record_hash": "b5a2cf5d39de"
+    "source_hash": "0c81a59d6dcb",
+    "record_hash": "d88ab5a0bf35"
   },
   "event-template-comptoir-bakery-macaron-workshop-ticket-duo-with-two-glasses-of-wi": {
     "event_template_id": "event-template-comptoir-bakery-macaron-workshop-ticket-duo-with-two-glasses-of-wi",
@@ -1689,17 +1689,17 @@
     "duration_minutes": null,
     "price_from": 228.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaronworkshop1_Medium_f57aa6fa-7aee-467d-b99d-deed4e3348bc.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.188857+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "779f00c25999",
-    "record_hash": "a48b560adefd"
+    "source_hash": "f64d09944345",
+    "record_hash": "0474a621550a"
   },
   "event-template-comptoir-bakery-macaron-workshop-ticket-duo-for-celebration": {
     "event_template_id": "event-template-comptoir-bakery-macaron-workshop-ticket-duo-for-celebration",
@@ -1726,17 +1726,17 @@
     "duration_minutes": null,
     "price_from": 240.0,
     "currency": "GBP",
-    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-srjl7-20261219100000",
+    "source_url": "https://bookwhen.com/comptoirbakeryschool/e/ev-snua8-20261220100000",
     "image_urls": [
       "https://www.comptoirbakery.co.uk/cdn/shop/files/macaronworkshop1_Medium_f57aa6fa-7aee-467d-b99d-deed4e3348bc.jpg?crop=center&height=1000&v=1756977830&width=1000"
     ],
     "location_scope": null,
     "status": "active",
     "first_seen_at": "2026-04-23T07:27:40.189002+00:00",
-    "last_seen_at": "2026-12-19T11:21:10.644774+00:00",
+    "last_seen_at": "2026-12-20T11:29:45.153175+00:00",
     "deleted_at": null,
-    "source_hash": "fcfe0920968f",
-    "record_hash": "229de301c3c6"
+    "source_hash": "2ba7505950d3",
+    "record_hash": "a09b376601f5"
   },
   "event-template-comptoir-bakery-chocolate-celebration-cake-after-work-bun-class": {
     "event_template_id": "event-template-comptoir-bakery-chocolate-celebration-cake-after-work-bun-class",
